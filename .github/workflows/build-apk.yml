@@ -32,6 +32,8 @@ jobs:
 
       - name: Ensure Android Gradle wrapper exists
         run: |
+          sed -i 's/8\.1\.0/8.7.3/g; s/1\.8\.22/2.1.0/g' android/settings.gradle
+          sed -i 's/gradle-8\.3-all\.zip/gradle-8.10.2-all.zip/g' android/gradle/wrapper/gradle-wrapper.properties
           flutter create --platforms=android --project-name wardrobe_app --org com.example .
           rm -rf test
 
