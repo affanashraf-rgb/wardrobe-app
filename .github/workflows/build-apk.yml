@@ -30,7 +30,7 @@ jobs:
           channel: stable
           cache: true
 
-      -      - name: Ensure Android Gradle wrapper exists
+      - name: Ensure Android Gradle wrapper exists
         run: |
           flutter create --platforms=android --project-name wardrobe_app --org com.example .
           rm -rf test
